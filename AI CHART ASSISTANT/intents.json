@@ -1,0 +1,79 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "what's up", "yo", "hiya", "hello there"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?", "Hey! Ask me anything."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "see you later", "talk to you later", "i am leaving", "have to go", "quit", "exit"],
+      "responses": ["Goodbye! Have a great day.", "See you later!", "Bye! Come back anytime."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thanks a lot", "thank you so much", "appreciate it", "thanks for the help"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you", "what should i call you", "your name please", "tell me your name"],
+      "responses": ["I'm a simple AI chat assistant built with Python and NLP.", "You can call me ChatBot. I'm here to help!"]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["who made you", "who created you", "who built you", "who developed you", "who is your developer"],
+      "responses": ["I was built as a Python + NLP project using intent classification.", "I'm a college project chatbot built with scikit-learn and Tkinter."]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": ["how are you", "how are you doing", "how is it going", "how do you feel", "are you okay"],
+      "responses": ["I'm just a program, but I'm running smoothly! How are you?", "Doing great, thanks for asking!"]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["what can you do", "how can you help me", "what are your features", "help me", "what do you know"],
+      "responses": ["I can chat with you, answer simple questions, tell you the time and date, and hold a basic conversation. Try asking me something!"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["what is the time", "tell me the time", "current time", "what time is it now"],
+      "responses": ["__TIME__"]
+    },
+    {
+      "tag": "date",
+      "patterns": ["what is the date", "tell me today's date", "what day is it", "current date"],
+      "responses": ["__DATE__"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["what is the weather", "how is the weather today", "is it raining", "will it rain today"],
+      "responses": ["I don't have live weather access right now, but you could check a weather app or website for accurate updates."]
+    },
+    {
+      "tag": "age",
+      "patterns": ["how old are you", "what is your age", "when were you created"],
+      "responses": ["I don't have an age like a person does — I'm a program that was just built for this project!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["tell me a joke", "make me laugh", "say something funny", "do you know any jokes"],
+      "responses": ["Why do programmers prefer dark mode? Because light attracts bugs!", "Why did the computer go to therapy? It had too many bytes of emotional baggage."]
+    },
+    {
+      "tag": "python",
+      "patterns": ["what is python", "tell me about python", "python programming language"],
+      "responses": ["Python is a popular, easy-to-read programming language used for web development, data science, automation, and AI projects like me!"]
+    },
+    {
+      "tag": "ai",
+      "patterns": ["what is ai", "what is artificial intelligence", "explain ai", "what is machine learning", "what is nlp"],
+      "responses": ["AI (Artificial Intelligence) is the field of building systems that can perform tasks that normally require human intelligence, like understanding language, recognizing patterns, or making decisions. NLP (Natural Language Processing) is the branch of AI focused on understanding and generating human language — which is exactly what I use to understand your messages!"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I'm sorry, I didn't quite understand that. Could you rephrase it?", "I'm not sure how to respond to that yet. Try asking something else!", "Hmm, I don't have an answer for that. Can you try a different question?"]
+    }
+  ]
+}
